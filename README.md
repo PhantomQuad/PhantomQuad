@@ -25,4 +25,4 @@ A k3s cluster on four Proxmox nodes in a spare room, hosting 15+ apps. Some of t
 
 ### About the repos here
 
-Most of my current code is private because it runs my house. The public repos are mainly from 2022 and 2023, when I was learning to code. The write-ups above are a better picture of what I do now.
+Most of my code is private because it runs my house. [arcade](https://github.com/PhantomQuad/arcade) is public: three browser games with no engine and no libraries. For the infrastructure work, start with the write-ups above.
