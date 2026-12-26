@@ -1,20 +1,28 @@
 <a href="https://nathanganderson.com/"><img src="assets/banner.svg" width="100%" alt="Nathan Anderson, Senior DevOps Engineer. Reliable by design. Boring on purpose."></a>
 
-I build and run Kubernetes platforms, CI/CD pipelines and infrastructure as code for systems that need to stay up. I spent seven years in desktop support and hardware before moving into development in 2022, so I have been on both ends of the incident call.
+I set the platform, pipeline and monitoring standards that other engineering teams build on, and I stay hands-on with the Kubernetes and AWS underneath them.
 
 **[Portfolio](https://nathanganderson.com/)** · **[LinkedIn](https://www.linkedin.com/in/nathanganderson/)** · **[Arcade](https://nathanganderson.com/arcade)** (three browser games I wrote from scratch)
 
-### What I run at home
+### What I do at work
 
-A k3s cluster on four Proxmox nodes in a spare room, hosting 15+ apps. Some of them have real users, including a gym's booking system.
+- **Platform:** made containers the default way to ship, and tune the shared Kubernetes platform
+- **Delivery:** designed the reusable pipeline standard, with compliance scanning built in
+- **Cloud:** led the evaluation behind a major on-prem-to-cloud migration
+- **Reliability:** wrote the monitoring and alerting standards, SLOs included
+- **People:** run the DevOps backlog, set technical direction, and mentor through pairing and training
 
-| Write-up | What it covers |
+### Design decisions I can show you
+
+Work systems stay private, so these cover the platform I designed and run at home: a k3s cluster on four Proxmox nodes with 15+ apps, including a gym's booking system.
+
+| Write-up | The decision |
 | --- | --- |
-| [Kubernetes platform](https://nathanganderson.com/work/kubernetes-platform/) | k3s, Proxmox, floating IPs, block storage and encrypted backups |
-| [Registry and CI](https://nathanganderson.com/work/registry-cicd/) | Moving off GHCR, then tracking down why pushed image tags were vanishing |
-| [AI gateway](https://nathanganderson.com/work/ai-gateway/) | One proxy for every LLM call, with usage tracking and spend alerts |
-| [Public services](https://nathanganderson.com/work/public-services/) | Running public apps from home without opening a port on the router |
-| [Fleet automation](https://nathanganderson.com/work/fleet-automation/) | Nightly patching for 13 hosts that stays quiet unless something is wrong |
+| [Kubernetes platform](https://nathanganderson.com/work/kubernetes-platform/) | What to make redundant, and which single point of failure to accept |
+| [Fleet automation](https://nathanganderson.com/work/fleet-automation/) | Staged kernel rollouts, tested over 63,000 simulated restarts |
+| [Registry and CI](https://nathanganderson.com/work/registry-cicd/) | Owning the image supply chain, and the failures that come with it |
+| [AI gateway](https://nathanganderson.com/work/ai-gateway/) | One shared service in place of a dozen integrations |
+| [Public services](https://nathanganderson.com/work/public-services/) | Running public apps without opening a port on the router |
 
 ### What I work with
 
