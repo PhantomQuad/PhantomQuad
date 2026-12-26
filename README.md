@@ -10,7 +10,8 @@ I set the platform, pipeline and monitoring standards that other engineering tea
 - **Delivery:** designed the reusable pipeline standard, with compliance scanning built in, and five teams have come to me for help with theirs
 - **Cloud:** led the evaluation behind a major on-prem-to-cloud migration
 - **Reliability:** wrote the monitoring and alerting standards, and built the Grafana pack every new Kubernetes service gets by default
-- **People:** run the DevOps backlog, set technical direction, and mentor through pairing and training
+- **Direction:** run the DevOps backlog and set technical direction across projects
+- **Mentoring:** a constant part of how I work, through pairing, training and mock interviews
 
 ### Design decisions I can show you
 
