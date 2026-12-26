@@ -7,9 +7,9 @@ I set the platform, pipeline and monitoring standards that other engineering tea
 ### What I do at work
 
 - **Platform:** made containers the default way to ship, and tune the shared Kubernetes platform
-- **Delivery:** designed the reusable pipeline standard, with compliance scanning built in
+- **Delivery:** designed the reusable pipeline standard, with compliance scanning built in, and five teams have come to me for help with theirs
 - **Cloud:** led the evaluation behind a major on-prem-to-cloud migration
-- **Reliability:** wrote the monitoring and alerting standards, SLOs included
+- **Reliability:** wrote the monitoring and alerting standards, and built the Grafana pack every new Kubernetes service gets by default
 - **People:** run the DevOps backlog, set technical direction, and mentor through pairing and training
 
 ### Design decisions I can show you
