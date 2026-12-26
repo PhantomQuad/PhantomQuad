@@ -1,22 +1,28 @@
-# 👨🏻‍💻 [Nathan Anderson](https://nathanganderson.com) [@PhantomQuad](https://nathanganderson.com)
+<a href="https://nathanganderson.com/"><img src="assets/banner.svg" width="100%" alt="Nathan Anderson, Senior DevOps Engineer. Reliable by design. Boring on purpose."></a>
 
-[![Linkedin Badge](https://img.shields.io/badge/-Nathan%20Anderson-blue?style=social&logo=Linkedin&logoColor=blue&link=https://www.linkedin.com/in/nathanganderson/)](https://www.linkedin.com/in/nathanganderson/) [![GitHub followers](https://img.shields.io/github/followers/PhantomQuad?label=Follow&style=social)](https://github.com/PhantomQuad/?tab=follow) 
+I build and run Kubernetes platforms, CI/CD pipelines and infrastructure as code for systems that need to stay up. I spent seven years in desktop support and hardware before moving into development in 2022, so I have been on both ends of the incident call.
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=PhantomQuad&theme=vue-dark)](https://git.io/streak-stats)
+**[Portfolio](https://nathanganderson.com/)** · **[LinkedIn](https://www.linkedin.com/in/nathanganderson/)** · **[Arcade](https://nathanganderson.com/arcade)** (three browser games I wrote from scratch)
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=PhantomQuad&count_private=true&theme=cobalt)](https://github.com/anuraghazra/github-readme-stats)
+### What I run at home
 
-<!--
-**PhantomQuad/PhantomQuad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A k3s cluster on four Proxmox nodes in a spare room, hosting 15+ apps. Some of them have real users, including a gym's booking system.
 
-Here are some ideas to get you started:
+| Write-up | What it covers |
+| --- | --- |
+| [Kubernetes platform](https://nathanganderson.com/work/kubernetes-platform/) | k3s, Proxmox, floating IPs, block storage and encrypted backups |
+| [Registry and CI](https://nathanganderson.com/work/registry-cicd/) | Moving off GHCR, then tracking down why pushed image tags were vanishing |
+| [AI gateway](https://nathanganderson.com/work/ai-gateway/) | One proxy for every LLM call, with usage tracking and spend alerts |
+| [Public services](https://nathanganderson.com/work/public-services/) | Running public apps from home without opening a port on the router |
+| [Fleet automation](https://nathanganderson.com/work/fleet-automation/) | Nightly patching for 13 hosts that stays quiet unless something is wrong |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work with
+
+- **Platform:** Kubernetes (CKA), Docker, Helm, Argo CD, Linux
+- **Infrastructure and delivery:** Terraform, Ansible, Jenkins, GitHub Actions, Azure DevOps
+- **Cloud and monitoring:** AWS, Azure, Prometheus, Grafana, Dynatrace
+- **Code and data:** Python, Bash, JavaScript, PostgreSQL, MySQL, MongoDB
+
+### About the repos here
+
+Most of my current code is private because it runs my house. The public repos are mainly from 2022 and 2023, when I was learning to code. The write-ups above are a better picture of what I do now.
